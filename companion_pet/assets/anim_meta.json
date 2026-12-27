@@ -1,0 +1,74 @@
+{
+  "swing": {
+    "frames": 76,
+    "fps": 24
+  },
+  "walkLeft": {
+    "frames": 39,
+    "fps": 24
+  },
+  "walkRight": {
+    "frames": 39,
+    "fps": 24
+  },
+  "happy": {
+    "frames": 72,
+    "fps": 24
+  },
+  "wink": {
+    "frames": 48,
+    "fps": 24
+  },
+  "sleepy": {
+    "frames": 72,
+    "fps": 24
+  },
+  "grievance": {
+    "frames": 84,
+    "fps": 24
+  },
+  "open": {
+    "frames": 72,
+    "fps": 24
+  },
+  "balling": {
+    "frames": 72,
+    "fps": 24
+  },
+  "unBalling": {
+    "frames": 72,
+    "fps": 24
+  },
+  "blinkLeft": {
+    "frames": 19,
+    "fps": 12
+  },
+  "blinkRight": {
+    "frames": 19,
+    "fps": 12
+  },
+  "jumpOutLeft": {
+    "frames": 27,
+    "fps": 24
+  },
+  "jumpOutRight": {
+    "frames": 27,
+    "fps": 24
+  },
+  "popOutLeft": {
+    "frames": 5,
+    "fps": 24
+  },
+  "popOutRight": {
+    "frames": 5,
+    "fps": 24
+  },
+  "popInLeft": {
+    "frames": 5,
+    "fps": 12
+  },
+  "popInRight": {
+    "frames": 5,
+    "fps": 24
+  }
+}
