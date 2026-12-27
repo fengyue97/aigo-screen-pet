@@ -11,10 +11,12 @@
 
   | 主题 | 预览 | 风格 |
   |---|---|---|
-  | 赛博霓虹 | <img src="docs/screenshots/theme-neon.png" width="260"> | 赛博朋克 HUD |
-  | 紫藤花信 | <img src="docs/screenshots/theme-wisteria.png" width="260"> | 粉紫唯美 |
-  | 星月魔法阵 | <img src="docs/screenshots/theme-starlight.png" width="260"> | 魔法少女 |
-  | 霓虹夏日 | <img src="docs/screenshots/theme-neon-summer.png" width="260"> | 蒸汽波 / 复古动画 |
+  | 赛博霓虹 | <img src="docs/screenshots/theme-neon.png" width="460"> | 赛博朋克 HUD |
+  | 紫藤花信 | <img src="docs/screenshots/theme-wisteria.png" width="460"> | 粉紫唯美 |
+  | 星月魔法阵 | <img src="docs/screenshots/theme-starlight.png" width="460"> | 魔法少女 |
+  | 霓虹夏日 | <img src="docs/screenshots/theme-neon-summer.png" width="460"> | 蒸汽波 / 复古动画 |
+
+
 所有主题均为追加式安装，不覆盖原主题，可在 AIGO 主题列表中随时切换和回退。
 
 
